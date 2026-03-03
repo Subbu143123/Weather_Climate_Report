@@ -1,0 +1,20 @@
+{
+  "fields": [
+    {"name":"STATION","type":"string"},
+    {"name":"DATE","type":"string"},
+    {"name":"LATITUDE","type":"float"},
+    {"name":"LONGITUDE","type":"float"},
+    {"name":"ELEVATION","type":"float"},
+    {"name":"NAME","type":"string"},
+    {"name":"TMP","type":"float"},
+    {"name":"DEW","type":"float"},
+    {"name":"SLP","type":"float"},
+    {"name":"WND_DIR","type":"integer"},
+    {"name":"WND_SPD","type":"float"},
+    {"name":"VIS","type":"float"},
+    {"name":"PCP01","type":"float"},
+    {"name":"PCP06","type":"float"},
+    {"name":"SKY_CVR","type":"integer"},
+    {"name":"MW_CODE","type":"string"}
+  ]
+}
